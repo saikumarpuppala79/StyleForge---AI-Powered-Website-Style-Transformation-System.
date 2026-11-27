@@ -1,2 +1,1 @@
-# StyleForge---AI-Powered-Website-Style-Transformation-System.
-StyleShift - Instantly transform and preview design styles with one click.
+StyleForge is an AI-Powered Website Style Transformation System that instantly transforms and previews the design style of any website. Users can change colors, fonts, layouts, and themes in one click without rewriting code. It makes web designing faster, smarter, and more creative for developers and designers.
